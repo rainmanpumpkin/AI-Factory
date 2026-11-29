@@ -1,0 +1,15 @@
+#!/bin/bash
+# AI-Factory CLI Wrapper
+
+# Set workspace directory
+WORKSPACE="/mnt/f/01_Coding/14_AI-Factory"
+
+# Check if Python is installed
+if ! command -v python3 &> /dev/null
+then
+    echo "python3 could not be found. Please install it."
+    exit 1
+fi
+
+# Run the Python CLI with all arguments
+PYTHONPATH="$WORKSPACE" python3 "$WORKSPACE/cli.py" "$@"
